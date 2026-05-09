@@ -1,0 +1,661 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+
+    <title>Happy Birthday, My Universe ❤️</title>
+    <meta
+      name="description"
+      content="Sebuah hadiah spesial untuk seseorang yang paling spesial."
+    />
+    <meta name="author" content="Riski Ananda" />
+
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Quicksand:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <canvas id="magicCanvas"></canvas>
+    <div class="floral-overlay"></div>
+
+    <audio id="bgm" loop preload="auto">
+      <source
+        src="./assets/audio/Stephen Sanchez - Until I Found You (Official Video) - StephenSanchezVEVO.mp3"
+        type="audio/mpeg"
+      />
+    </audio>
+
+    <div class="music-btn" id="playMusic" data-state="paused">
+      <div class="music-icon-wrapper">
+        <svg
+          class="music-icon"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+        >
+          <path d="M9 18V5l12-2v13"></path>
+          <circle cx="6" cy="18" r="3"></circle>
+          <circle cx="18" cy="16" r="3"></circle>
+        </svg>
+      </div>
+    </div>
+
+    <div id="envelope-wrapper">
+      <div class="envelope-layout-box">
+        <div class="opening-greeting">
+          <h2 class="opening-title">Hai, Semestaku...</h2>
+          <p class="opening-subtitle">
+            Ada sesuatu yang spesial untukmu hari ini.
+          </p>
+        </div>
+
+        <div class="envelope-container">
+          <div class="envelope" id="love-envelope">
+            <div class="env-letter">
+              <div class="letter-content-wrapper">
+                <span class="letter-title">Untukmu ❤️</span>
+              </div>
+            </div>
+
+            <div class="envelope-flap-bottom"></div>
+            <div class="envelope-flap-left"></div>
+            <div class="envelope-flap-right"></div>
+            <div class="envelope-flap-top"></div>
+
+            <div class="wax-seal">
+              <div class="wax-seal-inner"><span>R</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tap-indicator">
+          <p class="tap-text">
+            Ketuk amplopnya sayang <span class="beat-heart">❤️</span>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <nav class="side-navigation">
+      <ul class="side-nav" id="menu">
+        <li data-page="#page1" tooltip="Beranda" class="active">
+          <a href="#page1"><span class="nav-dot"></span></a>
+        </li>
+        <li data-page="#page2" tooltip="Tentangmu">
+          <a href="#page2"><span class="nav-dot"></span></a>
+        </li>
+        <li data-page="#page3" tooltip="Perjalanan">
+          <a href="#page3"><span class="nav-dot"></span></a>
+        </li>
+        <li data-page="#page4" tooltip="Galeri">
+          <a href="#page4"><span class="nav-dot"></span></a>
+        </li>
+        <li data-page="#page5" tooltip="Alasan Cinta">
+          <a href="#page5"><span class="nav-dot"></span></a>
+        </li>
+        <li data-page="#page6" tooltip="Suratku">
+          <a href="#page6"><span class="nav-dot"></span></a>
+        </li>
+      </ul>
+    </nav>
+
+    <main id="full-page" class="main-wrapper">
+      <section class="page-section active" id="page1">
+        <div class="container hero-container">
+          <div class="hero-content-wrapper hero-glass-card">
+            <span class="hero-overline">Teruntuk Gadis Paling Sempurna,</span>
+            <h1 id="typing-hero" class="hero-title shimmer-text"></h1>
+
+            <div class="divider-wrapper">
+              <div class="divider-line left-line"></div>
+              <div class="divider-icon">❤️</div>
+              <div class="divider-line right-line"></div>
+            </div>
+
+            <p
+              class="hero-subtitle"
+              animasi-tulisan="Hari ini adalah bukti bahwa alam semesta menciptakan mahakarya terindahnya. Dan mahakarya itu adalah kamu."
+            ></p>
+          </div>
+
+          <div class="mouse-scroll-indicator">
+            <div class="mouse-shape"><div class="mouse-animation"></div></div>
+            <span class="mouse-msg">Gulir perlahan ke bawah...</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-section" id="page2">
+        <div class="container profile-container">
+          <div class="section-header text-center">
+            <h2 class="section-title">Gadis Paling Sempurna</h2>
+            <p class="section-subtitle">Pemeran utama dalam cerita hidupku.</p>
+          </div>
+
+          <div class="glass-box profile-box">
+            <div class="row align-center">
+              <div class="col-5 photo-column text-center">
+                <div class="premium-polaroid tilt-left">
+                  <div class="tape-top"></div>
+                  <div class="polaroid-image-wrapper">
+                    <div
+                      class="image-distortion"
+                      style="
+                        background-image: url(&quot;./assets/images/Al.jpeg&quot;);
+                      "
+                    ></div>
+                  </div>
+                  <div class="polaroid-caption-wrapper">
+                    <h3 class="polaroid-caption-text">My Everything ❤️</h3>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-7 info-column">
+                <div class="info-wrapper">
+                  <ul class="romantic-list">
+                    <li class="list-item-row">
+                      <span class="list-icon">🌸</span
+                      ><strong class="list-label">Nama Lengkap :</strong
+                      ><span
+                        class="list-value"
+                        animasi-tulisan="Gadis Semesta"
+                      ></span>
+                    </li>
+                    <li class="list-item-row">
+                      <span class="list-icon">👑</span
+                      ><strong class="list-label">Title di Hidupku :</strong
+                      ><span
+                        class="list-value"
+                        animasi-tulisan="Tuan Putri / Ratuku"
+                      ></span>
+                    </li>
+                    <li class="list-item-row">
+                      <span class="list-icon">✨</span
+                      ><strong class="list-label">Sifat Terbaik :</strong
+                      ><span
+                        class="list-value"
+                        animasi-tulisan="Penyabar, Penyayang, & Pengertian"
+                      ></span>
+                    </li>
+                  </ul>
+
+                  <div class="love-stats-wrapper">
+                    <h4 class="stats-header" style="margin-bottom: 15px">
+                      Fakta Menarik:
+                    </h4>
+                    <div class="stat-item">
+                      <div class="stat-label-row">
+                        <span class="stat-name">Tingkat Kecantikan</span
+                        ><span class="stat-value">1000%</span>
+                      </div>
+                      <div class="progress-track">
+                        <div class="progress-fill fill-full"></div>
+                      </div>
+                    </div>
+                    <div class="stat-item">
+                      <div class="stat-label-row">
+                        <span class="stat-name">Kadar Kesabaran</span
+                        ><span class="stat-value">Tak Terhingga</span>
+                      </div>
+                      <div class="progress-track">
+                        <div class="progress-fill fill-almost"></div>
+                      </div>
+                    </div>
+                    <div class="stat-item">
+                      <div class="stat-label-row">
+                        <span class="stat-name">Rasa Cintaku</span
+                        ><span class="stat-value"
+                          >Loading Error (Terlalu Banyak)</span
+                        >
+                      </div>
+                      <div class="progress-track">
+                        <div class="progress-fill infinite-load"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-section" id="page3">
+        <div class="container timeline-container">
+          <div class="section-header text-center">
+            <h2 class="section-title">Perjalanan Cerita Kita</h2>
+            <p class="section-subtitle">
+              Setiap detiknya adalah memori berharga.
+            </p>
+          </div>
+
+          <div class="glass-box timeline-box">
+            <div class="vertical-timeline-wrapper">
+              <div class="timeline-line"></div>
+              <div class="timeline-block left-block">
+                <div class="timeline-dot-wrapper">
+                  <div class="timeline-dot"></div>
+                </div>
+                <div class="timeline-content glass-card">
+                  <span class="tl-date">Awal Mula</span>
+                  <h3 class="tl-title">Pertemuan Pertama</h3>
+                  <p class="tl-desc">
+                    Hari dimana aku melihat senyummu untuk pertama kalinya. Saat
+                    itu aku tahu, ada yang berbeda.
+                  </p>
+                </div>
+              </div>
+              <div class="timeline-block right-block">
+                <div class="timeline-dot-wrapper">
+                  <div class="timeline-dot"></div>
+                </div>
+                <div class="timeline-content glass-card">
+                  <span class="tl-date">Langkah Berani</span>
+                  <h3 class="tl-title">Kencan Pertama</h3>
+                  <p class="tl-desc">
+                    Masih ingat deg-degannya? Tapi bersamamu, segalanya terasa
+                    begitu nyaman dan mengalir apa adanya.
+                  </p>
+                </div>
+              </div>
+              <div class="timeline-block left-block">
+                <div class="timeline-dot-wrapper">
+                  <div class="timeline-dot"></div>
+                </div>
+                <div class="timeline-content glass-card">
+                  <span class="tl-date">Momen Manis</span>
+                  <h3 class="tl-title">Tawa Bersama</h3>
+                  <p class="tl-desc">
+                    Semua hal-hal konyol dan receh yang kita tertawakan bersama.
+                    Momen sederhana namun sangat berarti.
+                  </p>
+                </div>
+              </div>
+              <div class="timeline-block right-block">
+                <div class="timeline-dot-wrapper">
+                  <div class="timeline-dot"></div>
+                </div>
+                <div class="timeline-content glass-card">
+                  <span class="tl-date">Saling Menguatkan</span>
+                  <h3 class="tl-title">Support System</h3>
+                  <p class="tl-desc">
+                    Melewati hari-hari berat bersama. Terima kasih sudah selalu
+                    ada disaat aku membutuhkanmu.
+                  </p>
+                </div>
+              </div>
+              <div class="timeline-block left-block">
+                <div class="timeline-dot-wrapper">
+                  <div class="timeline-dot"></div>
+                </div>
+                <div class="timeline-content glass-card">
+                  <span class="tl-date">Hari Ini</span>
+                  <h3 class="tl-title">Merayakanmu</h3>
+                  <p class="tl-desc">
+                    Hari ini sepenuhnya milikmu. Merayakan bidadariku yang
+                    sedang bertambah usia.
+                  </p>
+                </div>
+              </div>
+              <div class="timeline-block right-block">
+                <div class="timeline-dot-wrapper">
+                  <div class="timeline-dot heart-dot">❤️</div>
+                </div>
+                <div class="timeline-content glass-card highlight-card">
+                  <span class="tl-date">Masa Depan</span>
+                  <h3 class="tl-title">Selamanya</h3>
+                  <p class="tl-desc">
+                    Cerita ini belum selesai. Kita akan menulis lebih banyak bab
+                    indah bersama-sama.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-section" id="page4">
+        <div class="container gallery-container">
+          <div class="section-header text-center">
+            <h2 class="section-title">Galeri Memori</h2>
+            <p class="section-subtitle">
+              Pilih folder untuk membuka laci kenangan kita.
+            </p>
+          </div>
+
+          <div class="glass-box gallery-box">
+            <div class="row h-100">
+              <div class="col-3 folder-nav-column">
+                <ul class="folder-navigation-list">
+                  <li data-target="#folder-dates" class="folder-item selected">
+                    <div class="folder-ui">
+                      <div class="folder-back">
+                        <div class="paper-sheet"></div>
+                        <div class="paper-sheet"></div>
+                        <div class="folder-front"></div>
+                      </div>
+                    </div>
+                    <span class="folder-label">Kencan Kita</span>
+                  </li>
+                  <li data-target="#folder-smiles" class="folder-item">
+                    <div class="folder-ui">
+                      <div class="folder-back">
+                        <div class="paper-sheet"></div>
+                        <div class="paper-sheet"></div>
+                        <div class="folder-front"></div>
+                      </div>
+                    </div>
+                    <span class="folder-label">Senyuman Manis</span>
+                  </li>
+                  <li data-target="#folder-random" class="folder-item">
+                    <div class="folder-ui">
+                      <div class="folder-back">
+                        <div class="paper-sheet"></div>
+                        <div class="paper-sheet"></div>
+                        <div class="folder-front"></div>
+                      </div>
+                    </div>
+                    <span class="folder-label">Momen Random</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="col-9 folder-content-column">
+                <div class="gallery-content-pane active" id="folder-dates">
+                  <div class="polaroid-grid">
+                    <div class="polaroid-card">
+                      <div class="polaroid-image">
+                        <img
+                          src="./assets/images/kasir.png"
+                          class="gallery-img"
+                          data-caption="Kencan Pertama"
+                        />
+                      </div>
+                      <div class="polaroid-footer">Kencan Pertama</div>
+                    </div>
+                    <div class="polaroid-card">
+                      <div class="polaroid-image">
+                        <img
+                          src="./assets/images/peta.png"
+                          class="gallery-img"
+                          data-caption="Makan Bareng"
+                        />
+                      </div>
+                      <div class="polaroid-footer">Dinner Manis</div>
+                    </div>
+                    <div class="polaroid-card">
+                      <div class="polaroid-image">
+                        <img
+                          src="./assets/images/absensi.png"
+                          class="gallery-img"
+                          data-caption="Jalan-jalan"
+                        />
+                      </div>
+                      <div class="polaroid-footer">Jalan Sore</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="gallery-content-pane" id="folder-smiles">
+                  <div class="polaroid-grid">
+                    <div class="polaroid-card">
+                      <div class="polaroid-image">
+                        <img
+                          src="./assets/images/notes_lite.png"
+                          class="gallery-img"
+                          data-caption="Senyum Favoritku"
+                        />
+                      </div>
+                      <div class="polaroid-footer">Senyum Favoritku</div>
+                    </div>
+                    <div class="polaroid-card">
+                      <div class="polaroid-image">
+                        <img
+                          src="./assets/images/web_isometric.png"
+                          class="gallery-img"
+                          data-caption="Ketawa Lepas"
+                        />
+                      </div>
+                      <div class="polaroid-footer">Tawa Lepas</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="gallery-content-pane" id="folder-random">
+                  <div class="polaroid-grid">
+                    <div class="polaroid-card">
+                      <div class="polaroid-image">
+                        <img
+                          src="./assets/images/escape_labyrinth.webp"
+                          class="gallery-img"
+                          data-caption="Muka Lucu"
+                        />
+                      </div>
+                      <div class="polaroid-footer">Tetap Cantik</div>
+                    </div>
+                    <div class="polaroid-card">
+                      <div class="polaroid-image">
+                        <img
+                          src="./assets/images/box_dungeon.webp"
+                          class="gallery-img"
+                          data-caption="Lagi Tidur"
+                        />
+                      </div>
+                      <div class="polaroid-footer">Sleepy Head</div>
+                    </div>
+                    <div class="polaroid-card">
+                      <div class="polaroid-image">
+                        <img
+                          src="./assets/images/prediksi_kemiskinan.png"
+                          class="gallery-img"
+                          data-caption="Tingkah Aneh"
+                        />
+                      </div>
+                      <div class="polaroid-footer">Tingkah Aneh</div>
+                    </div>
+                    <div class="polaroid-card">
+                      <div class="polaroid-image">
+                        <img
+                          src="./assets/images/laravel_maps_demo.png"
+                          class="gallery-img"
+                          data-caption="Selfie Time"
+                        />
+                      </div>
+                      <div class="polaroid-footer">Selfie Time</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-section" id="page5">
+        <div class="container reasons-container">
+          <div class="section-header text-center">
+            <h2 class="section-title">Kenapa Aku Memilihmu?</h2>
+            <p class="section-subtitle">
+              Ketuk kartunya untuk melihat rahasiaku.
+            </p>
+          </div>
+
+          <div class="glass-box reasons-scroll-box">
+            <div class="flip-cards-grid">
+              <div class="flip-card-wrapper">
+                <div class="flip-card-inner">
+                  <div class="flip-front theme-1"><span>1</span></div>
+                  <div class="flip-back">
+                    <p>Senyummu menenangkan badai di kepalaku.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="flip-card-wrapper">
+                <div class="flip-card-inner">
+                  <div class="flip-front theme-2"><span>2</span></div>
+                  <div class="flip-back">
+                    <p>Kamu mendengarkan ceritaku dengan antusias.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="flip-card-wrapper">
+                <div class="flip-card-inner">
+                  <div class="flip-front theme-3"><span>3</span></div>
+                  <div class="flip-back">
+                    <p>Kesabaranmu saat menghadapi keras kepalaku.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="flip-card-wrapper">
+                <div class="flip-card-inner">
+                  <div class="flip-front theme-4"><span>4</span></div>
+                  <div class="flip-back">
+                    <p>Mata indahmu saat menatapku.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="flip-card-wrapper">
+                <div class="flip-card-inner">
+                  <div class="flip-front theme-2"><span>5</span></div>
+                  <div class="flip-back">
+                    <p>Cara kamu tertawa yang menular.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="flip-card-wrapper">
+                <div class="flip-card-inner">
+                  <div class="flip-front theme-1"><span>6</span></div>
+                  <div class="flip-back">
+                    <p>Pelukanmu adalah tempat ternyamanku.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="flip-card-wrapper">
+                <div class="flip-card-inner">
+                  <div class="flip-front theme-4"><span>7</span></div>
+                  <div class="flip-back">
+                    <p>Ketulusan hatimu kepada semua orang.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="flip-card-wrapper">
+                <div class="flip-card-inner">
+                  <div class="flip-front theme-3"><span>8</span></div>
+                  <div class="flip-back">
+                    <p>Kamu selalu mendukung impianku.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="flip-card-wrapper">
+                <div class="flip-card-inner">
+                  <div class="flip-front theme-3"><span>9</span></div>
+                  <div class="flip-back">
+                    <p>Suaramu adalah melodi favoritku.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="flip-card-wrapper">
+                <div class="flip-card-inner">
+                  <div class="flip-front theme-4"><span>10</span></div>
+                  <div class="flip-back">
+                    <p>Aku bisa jadi diriku sendiri di dekatmu.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="flip-card-wrapper">
+                <div class="flip-card-inner">
+                  <div class="flip-front theme-1"><span>11</span></div>
+                  <div class="flip-back">
+                    <p>Namamu di notifikasi bikin aku bahagia.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="flip-card-wrapper">
+                <div class="flip-card-inner">
+                  <div class="flip-front theme-2"><span>12</span></div>
+                  <div class="flip-back">
+                    <p>Karena kamu adalah takdir terindahku.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-section" id="page6">
+        <div class="container letter-container">
+          <div class="letter-paper">
+            <div class="wax-seal-small">💌</div>
+            <h2 class="letter-main-title text-center">Untuk Kesayanganku</h2>
+
+            <div class="letter-body">
+              <p class="letter-text-line" animasi-tulisan="Hai sayang,"></p>
+              <p
+                class="letter-text-line"
+                animasi-tulisan="Selamat ulang tahun! Maaf jika kejutan ini hanya berupa halaman web sederhana. Tapi ketahuilah, setiap baris kode di sini kutulis sambil memikirkan senyum manismu."
+              ></p>
+              <p
+                class="letter-text-line"
+                animasi-tulisan="Terima kasih sudah terlahir ke dunia ini. Terima kasih sudah kuat melewati banyak hal, dan terima kasih sudah memilihku untuk menjadi bagian dari ceritamu. Di usiamu yang baru ini, aku berdoa semoga Tuhan selalu menjaga senyum indah di wajahmu."
+              ></p>
+              <p
+                class="letter-text-line"
+                animasi-tulisan="Aku mungkin bukan pria yang sempurna. Tapi satu hal yang pasti, aku akan selalu berusaha menjadi versi terbaik dari diriku untuk bisa selalu menjagamu. Terbanglah setinggi yang kamu mau, aku akan selalu menjadi tempatmu untuk pulang."
+              ></p>
+            </div>
+
+            <div class="letter-footer">
+              <div class="signature-block">
+                <span class="closing-salutation">Dengan segenap cintaku,</span>
+                <h3 class="signature-text">Riski Ananda</h3>
+                <span class="signature-quote"
+                  >"I love you in every universe."</span
+                >
+              </div>
+            </div>
+
+            <div class="action-block text-center" style="margin-top: 30px">
+              <p
+                style="
+                  margin-bottom: 15px;
+                  font-weight: 700;
+                  color: var(--primary-color);
+                "
+              >
+                Udah baca suratnya? Balas di sini ya 👇
+              </p>
+              <a
+                href="https://wa.me/628123456789?text=Halo%20sayang,%20aku%20udah%20baca%20suratnya!%20Makasih%20ya%20%E2%9D%A4%EF%B8%8F"
+                class="btn-whatsapp-massive"
+              >
+                <span class="btn-text">Peluk Aku Lewat WhatsApp ❤️</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="imageModal" class="lightbox-modal">
+      <div class="lightbox-close-btn">&times;</div>
+      <div class="lightbox-content-wrapper">
+        <img class="lightbox-image" id="expandedImg" alt="Kenangan" />
+        <div id="imageCaption" class="lightbox-caption"></div>
+      </div>
+    </div>
+
+    <script src="./assets/js/scroll.js"></script>
+    <script src="./assets/js/scrollpage.js"></script>
+    <script src="./assets/js/scripts.js"></script>
+  </body>
+</html>
